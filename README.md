@@ -1,7 +1,37 @@
 ## [Introduction of Agent Skills](https://anthropic.skilljar.com/introduction-to-agent-skills)
 
-### What are skills?
-### Creating your first skill
+### [What are skills?](https://anthropic.skilljar.com/introduction-to-agent-skills/434525)
+  - Skills are folders of instructions that Claude Code can discover and use to handle tasks more accurately.
+  - Skills just for you go here:
+    - `~/.claude/skills`
+  - Project skills go here:
+    - `.claude/skills`
+  - Claude uses the description to match skills to requests.
+  - Skills load when Claude recognises the context matches the description.
+  - `CLAUDE.md` loads into every conversation.
+  - slash commands have to be called.
+  - SO the file tree could be something like:
+  - .`claude
+
+  <img width="120" height="313" alt="Screenshot 2026-07-02 at 14 51 41" src="https://github.com/user-attachments/assets/4ad0626a-283b-4553-993c-6f1e01776d94" />
+/skills/pr-review/SKILL.md`
+
+- front matter could be like:
+
+```
+---
+name: pr-review
+description: Reviews pull requests for code quality. Use when reviewing PRs or checking code changes.
+---
+```
+
+- I then made `test-skill` in `/Users/sandyboy/Desktop/All/projects/01_mcp/01_gym`
+- also `qs-summary` in `/Users/sandyboy/Desktop/apps/09_QS/.claude/skills/qs-summary`
+
+### [Creating your first skill](https://anthropic.skilljar.com/introduction-to-agent-skills/434527)
+
+
+
 ### Configuration and multi-file skills
 ### Skills vs. other Claude Code features
 ### Sharing skills
